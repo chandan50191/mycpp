@@ -2,7 +2,7 @@
 using namespace std;
 
 // modify Using a pointer
-// pass by reference using references
+// pass by reference using reference pointer
 void changeA(int* ptr)
 {
     *ptr = 20;
@@ -15,15 +15,10 @@ int changeADirect(int change)
     return change;
 }
 // // pass by reference using alias
-void changeC(int &b)
+// Using a reference (recommended C++ approach)
+void changeC(int& b)
 {
     b = 40;
-}
-
-// Using a reference (recommended C++ approach)
-void changeD(int& ref)
-{
-    ref = 20;
 }
 
 int main()
